@@ -1,20 +1,20 @@
-# Tiny Tapeout project information (TTSKY26d)
+# Tiny Tapeout project information (Analog / Mixed-Signal 2x2 Tile)
 project:
-  title:        "2nd-Order CT Sigma-Delta Modulator with 8-Tap FIR DAC"
-  author:       "Orlando A. Palmas"
+  title:        "2nd-Order Continuous-Time Sigma-Delta Modulator with 8-Tap FIR DAC"
+  author:       "Orlando Arturo Palma León"
   discord:      ""
-  description:  "2nd-order Continuous-Time Sigma-Delta (CTSD) ADC modulator in sky130A with an 8-tap FIR feedback DAC and ELD compensation achieving 97.6 dB SNDR."
+  description:  "Fully differential 2nd-order continuous-time Sigma-Delta (CTSD) modulator with an 8-tap FIR feedback DAC and 3-tap inner loop in SkyWater 130nm (9.14-bit ENOB at OSR=256, fs=10 MHz)."
   language:     "Analog"
-  clock_hz:     10000000       # 10 MHz master sampling clock
+  clock_hz:     10000000
 
-  # Tile size: 2x2 analog/mixed-signal tile
+  # Tile size: 2x2 analog template (334.88 um x 225.76 um)
   tiles: "2x2"
   analog_pins: 3
 
-  # Top module name must match GDS/LEF cell name
+  # Top module name
   top_module:  "tt_um_ctsd_modulator"
 
-  # Source files (blackbox stub for analog/custom GDS flow)
+  # Source files (blackbox stub for TinyTapeout integration harness)
   source_files:
     - "project.v"
 
@@ -31,8 +31,8 @@ pinout:
   ui[7]: ""
 
   # Outputs
-  uo[0]: "bitstream_p (1-bit PDM digital output)"
-  uo[1]: "bitstream_n (Complementary PDM digital output)"
+  uo[0]: "Qp (1-bit positive differential bitstream output)"
+  uo[1]: "Qn (1-bit negative differential bitstream output)"
   uo[2]: ""
   uo[3]: ""
   uo[4]: ""
@@ -51,9 +51,9 @@ pinout:
   uio[7]: ""
 
   # Analog pins
-  ua[0]: "vin_p (Differential positive analog input)"
-  ua[1]: "vin_n (Differential negative analog input)"
-  ua[2]: "vcm (Common-mode reference voltage 0.90 V)"
+  ua[0]: "Vip (Positive differential analog input, Vcm = 0.9 V)"
+  ua[1]: "Vin (Negative differential analog input, Vcm = 0.9 V)"
+  ua[2]: "VCM (Common-mode reference voltage = 0.9 V)"
   ua[3]: ""
   ua[4]: ""
   ua[5]: ""
