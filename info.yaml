@@ -1,9 +1,9 @@
 # Tiny Tapeout project information (Analog / Mixed-Signal 2x2 Tile)
 project:
-  title:        "2nd-Order Continuous-Time Sigma-Delta Modulator with 8-Tap FIR DAC"
+  title:        "2nd-Order CT Sigma-Delta Modulator with FIR DAC (v2)"
   author:       "Orlando Arturo Palma León"
   discord:      ""
-  description:  "Fully differential 2nd-order continuous-time Sigma-Delta (CTSD) modulator with an 8-tap FIR feedback DAC and 3-tap inner loop in SkyWater 130nm (9.14-bit ENOB at OSR=256, fs=10 MHz)."
+  description:  "Fully differential 2nd-order continuous-time sigma-delta modulator (fs = 10 MHz, OSR 256) with an 8-tap FIR feedback DAC, 6-tap inner compensation network, two-stage Miller OTAs, on-chip VREF buffer and beta-multiplier bias, in SkyWater 130 nm."
   language:     "Analog"
   clock_hz:     10000000
 
@@ -51,9 +51,9 @@ pinout:
   uio[7]: ""
 
   # Analog pins
-  ua[0]: "Vip (Positive differential analog input, Vcm = 0.9 V)"
-  ua[1]: "Vin (Negative differential analog input, Vcm = 0.9 V)"
-  ua[2]: "VCM (Common-mode reference voltage = 0.9 V)"
+  ua[0]: "Vip (positive differential analog input, common mode 0.75 V)"
+  ua[1]: "Vin (negative differential analog input, common mode 0.75 V)"
+  ua[2]: "VCM (common-mode reference input, 0.75 V; VREF = 2 x VCM is generated on chip)"
   ua[3]: ""
   ua[4]: ""
   ua[5]: ""
