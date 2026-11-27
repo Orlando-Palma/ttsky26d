@@ -448,6 +448,10 @@ MACRO tt_um_ctsd_modulator
       LAYER met4 ;
         RECT 1.000 5.000 3.000 220.760 ;
     END
+    PORT
+      LAYER met4 ;
+        RECT 329.750 5.000 331.750 220.760 ;
+    END
   END VDPWR
   PIN VGND
     DIRECTION INOUT ;
@@ -455,6 +459,10 @@ MACRO tt_um_ctsd_modulator
     PORT
       LAYER met4 ;
         RECT 4.000 5.000 6.000 220.760 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 332.500 5.000 334.500 220.760 ;
     END
   END VGND
   OBS
@@ -512,8 +520,10 @@ MACRO tt_um_ctsd_modulator
         RECT 139.010 224.360 140.670 225.760 ;
         RECT 141.770 224.360 143.430 225.760 ;
         RECT 144.530 224.360 146.190 225.760 ;
-        RECT 147.290 224.360 334.500 225.760 ;
-        RECT 15.845 1.400 334.500 224.360 ;
+        RECT 147.290 224.360 333.760 225.760 ;
+        RECT 15.845 221.160 333.760 224.360 ;
+        RECT 15.845 4.600 329.350 221.160 ;
+        RECT 15.845 1.400 333.760 4.600 ;
         RECT 15.845 0.000 16.170 1.400 ;
         RECT 17.870 0.000 35.490 1.400 ;
         RECT 37.190 0.000 54.810 1.400 ;
@@ -522,7 +532,7 @@ MACRO tt_um_ctsd_modulator
         RECT 95.150 0.000 112.770 1.400 ;
         RECT 114.470 0.000 132.090 1.400 ;
         RECT 133.790 0.000 151.410 1.400 ;
-        RECT 153.110 0.000 334.500 1.400 ;
+        RECT 153.110 0.000 333.760 1.400 ;
   END
 END tt_um_ctsd_modulator
 END LIBRARY
