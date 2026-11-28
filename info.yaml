@@ -3,13 +3,13 @@ project:
   title:        "2nd-Order CT Sigma-Delta Modulator with FIR DAC (v2)"
   author:       "Orlando Arturo Palma León"
   discord:      ""
-  description:  "Fully differential 2nd-order continuous-time sigma-delta modulator (fs = 10 MHz, OSR 256) with an 8-tap FIR feedback DAC, 6-tap inner compensation network, two-stage Miller OTAs, on-chip VREF buffer and beta-multiplier bias, in SkyWater 130 nm."
+  description:  "Fully differential 2nd-order continuous-time sigma-delta modulator (fs = 10 MHz, OSR 256) with an 8-tap FIR feedback DAC, 6-tap inner compensation network, two-stage Miller OTAs, on-chip VCM divider and VREF buffer, and beta-multiplier bias, in SkyWater 130 nm."
   language:     "Analog"
   clock_hz:     10000000
 
   # Tile size: 2x2 analog template (334.88 um x 225.76 um)
   tiles: "2x2"
-  analog_pins: 3
+  analog_pins: 2
 
   # Top module name
   top_module:  "tt_um_ctsd_modulator"
@@ -51,9 +51,9 @@ pinout:
   uio[7]: ""
 
   # Analog pins
-  ua[0]: "Vip (positive differential analog input, common mode 0.75 V)"
-  ua[1]: "Vin (negative differential analog input, common mode 0.75 V)"
-  ua[2]: "VCM (common-mode reference input, 0.75 V; VREF = 2 x VCM is generated on chip)"
+  ua[0]: "Vip (positive differential analog input, common mode 5/12 VDD = 0.75 V at 1.8 V)"
+  ua[1]: "Vin (negative differential analog input, common mode 5/12 VDD = 0.75 V at 1.8 V)"
+  ua[2]: ""
   ua[3]: ""
   ua[4]: ""
   ua[5]: ""
